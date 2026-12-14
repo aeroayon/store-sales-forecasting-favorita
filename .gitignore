@@ -27,3 +27,15 @@ models/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+# Include only required deployment assets
+!data/processed/
+data/processed/*
+!data/processed/test_features.parquet
+
+!models/
+models/*
+!models/phase_10/
+models/phase_10/*
+!models/phase_10/final_xgboost_pipeline.pkl
